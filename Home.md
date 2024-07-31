@@ -64,6 +64,7 @@ At last, we can install KubeVirtBMC (v0.3.0 is the latest version at the time be
 ```shell
 git clone https://github.com/starbops/kubevirtbmc.git
 cd kubevirtbmc/
+git checkout tags/v0.3.0 -b v0.3.0
 make deploy IMG=starbops/virtbmc-controller:v0.3.0
 ```
 
