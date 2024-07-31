@@ -10,7 +10,7 @@ You need to have a Kubernetes cluster accessible and have KubeVirt installed on 
 2. Install Kubernetes on the newly provisioned machine (I choose RKE2 as my distribution of choice)
    ```shell
    # Install RKE2
-   curl -sfL https://get.rke2.io | sudo INSTALL_RKE2_CHANNEL=stable sh -
+   curl -sfL https://get.rke2.io | sudo INSTALL_RKE2_VERSION=v1.28.11+rke2r1 sh -
 
    # Start RKE2 service
    sudo systemctl enable rke2-server.service --now
